@@ -1,0 +1,40 @@
+LICENCIAMENTO DUPLO — GAMES COM IA OPEN SOURCE
+
+====================================================================
+1. TEXTOS, CURADORIA E TRILHA DIDÁTICA (*.md, trilha/)
+Licença: Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0
+Internacional (CC BY-NC-SA 4.0)
+====================================================================
+
+Você tem o direito de compartilhar e adaptar este material gratuitamente,
+desde que dê os créditos (BY), NÃO utilize para fins comerciais ou revenda
+em plataformas pagas (NC) e mantenha a mesma licença aberta (SA).
+
+Texto completo: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
+
+====================================================================
+2. TEMPLATES E ARQUIVOS DE CONFIGURAÇÃO (templates/)
+Licença: MIT License
+====================================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+3. PROCEDÊNCIA DA CURADORIA INCORPORADA
+O material original de awesome-ai-gamedev-2026 foi licenciado sob CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Essa licença original permanece aplicável ao material de origem isolado; a compilação e as adaptações desta fusão seguem CC BY-NC-SA 4.0. O catálogo registra as origens. Recursos externos mantêm suas próprias licenças. A indicação original de licença MIT dos templates foi preservada; o titular deve completar o aviso de copyright antes de publicar.

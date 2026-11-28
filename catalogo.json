@@ -1,0 +1,1759 @@
+[
+  {
+    "titulo": "Model Context Protocol (MCP) Course",
+    "url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
+    "categorias": [
+      "agentes"
+    ],
+    "formato": "Curso",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Fundamentos e implementação de MCP.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-1-fundacao/02-agentes-git-e-mcp.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "AI Agents Course",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "categorias": [
+      "agentes"
+    ],
+    "formato": "Curso",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Arquitetura de agentes, ferramentas e workflows.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-1-fundacao/02-agentes-git-e-mcp.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Machine Learning for Games Course",
+    "url": "https://huggingface.co/learn/ml-games-course/unit0/introduction",
+    "categorias": [
+      "agentes"
+    ],
+    "formato": "Curso",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "IA aplicada ao desenvolvimento e ao gameplay.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Cursos Gratuitos da Anthropic",
+    "url": "https://blog.coursera.org/10-free-anthropic-ai-courses-launch-today-on-coursera-with-more-coming-each-month-to-help-learners-stay-current/",
+    "categorias": [
+      "agentes"
+    ],
+    "formato": "Catálogo de cursos",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Formação em Skills e fluência em IA; confirmar condições de acesso e certificados.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-1-fundacao/02-agentes-git-e-mcp.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Unreal Engine 5 Beginner Tutorial 2026 (UE 5.8 Starter Course)",
+    "url": "https://www.youtube.com/watch?v=e83pKSlfGR0",
+    "categorias": [
+      "engines"
+    ],
+    "formato": "Vídeo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Introdução à Unreal; confirmar versão e data no vídeo.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-1-fundacao/01-escopo-e-gdd.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Learn Unreal Engine 5 FREE COMPLETE Course",
+    "url": "https://www.youtube.com/watch?v=LyEsOYSj2Is",
+    "categorias": [
+      "engines"
+    ],
+    "formato": "Vídeo",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Curso introdutório de Unreal; confirmar versão e data.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-1-fundacao/01-escopo-e-gdd.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Learn GDScript From Zero",
+    "url": "https://gdquest.itch.io/learn-godot-gdscript",
+    "categorias": [
+      "engines"
+    ],
+    "formato": "Curso interativo",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Aprender lógica e GDScript do zero.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-1-fundacao/01-escopo-e-gdd.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Master 3D in Godot 4.5 (PT-BR)",
+    "url": "https://www.youtube.com/watch?v=yi13lzU6Ueo",
+    "categorias": [
+      "engines"
+    ],
+    "formato": "Vídeo",
+    "idioma": "PT-BR",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Fundamentos de desenvolvimento 3D em Godot em português.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-1-fundacao/01-escopo-e-gdd.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "50+ Horas de Cursos Open Source de Godot 4",
+    "url": "https://www.reddit.com/r/godot/comments/1uv562e/50_hours_of_free_opensource_godot_4_courses/",
+    "categorias": [
+      "engines"
+    ],
+    "formato": "Discussão comunitária",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Coleção de cursos; seguir links originais e verificar licença individual.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Create with Code",
+    "url": "https://learn.unity.com/course/create-with-code",
+    "categorias": [
+      "engines"
+    ],
+    "formato": "Curso",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Programação de jogos com Unity.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Blender 4.5 LTS Beginner Basics Complete Course (CG Cookie)",
+    "url": "https://www.classcentral.com/course/youtube-blender-4-5-lts-beginner-basics-complete-course-513495",
+    "categorias": [
+      "arte"
+    ],
+    "formato": "Catálogo de curso",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Formação introdutória em Blender 4.5 LTS; seguir vídeo original.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-2-pipeline/04-arte-3d-com-ia-e-blender.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "Blender 4.5 Full Course",
+    "url": "https://www.youtube.com/watch?v=3zLDkTkfjyQ",
+    "categorias": [
+      "arte"
+    ],
+    "formato": "Vídeo",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Modelagem, materiais e fundamentos do Blender.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "FULL 1-Hour Game Asset Tutorial in Blender",
+    "url": "https://www.youtube.com/watch?v=WaIUaDtGzco",
+    "categorias": [
+      "arte"
+    ],
+    "formato": "Vídeo",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Preparar malhas para utilização em jogos.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md",
+        "trilha/fase-2-pipeline/04-arte-3d-com-ia-e-blender.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "awesome-learn-gamedev (GitHub)",
+    "url": "https://github.com/dawdle-deer/awesome-learn-gamedev",
+    "categorias": [
+      "cursos"
+    ],
+    "formato": "Catálogo",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Currículo abrangente de game development.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "CURSOS-GRATUITOS.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01"
+    ]
+  },
+  {
+    "titulo": "awesome-3d-skills (GitHub)",
+    "url": "https://github.com/zhuyansen/awesome-3d-skills",
+    "categorias": [
+      "agentes"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Skills para ferramentas de produção 3D.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-1-fundacao/02-agentes-git-e-mcp.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Best MCP Servers for Game Development in 2026 (Sprixen)",
+    "url": "https://sprixen.com/blog/best-mcp-servers-for-game-development-2026",
+    "categorias": [
+      "mcp"
+    ],
+    "formato": "Artigo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Curadoria de integrações; confirmar cada servidor na origem.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-1-fundacao/02-agentes-git-e-mcp.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02",
+      "04"
+    ]
+  },
+  {
+    "titulo": "Unreal MCP Setup UE 5.8 (YouTube · Nov/2026)",
+    "url": "https://www.youtube.com/watch?v=uzacQGEZUh0",
+    "categorias": [
+      "mcp"
+    ],
+    "formato": "Vídeo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Configuração de MCP na Unreal; confirmar versão e data.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-1-fundacao/02-agentes-git-e-mcp.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02",
+      "04"
+    ]
+  },
+  {
+    "titulo": "Hunyuan3D-2 (GitHub)",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+    "categorias": [
+      "arte"
+    ],
+    "formato": "Modelo / código",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Geração 3D; verificar licença específica dos pesos e uso comercial.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-2-pipeline/04-arte-3d-com-ia-e-blender.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "TRELLIS 2 no ComfyUI (Guia Completo · Abr/2026)",
+    "url": "https://trellis2.app/blog/trellis-2-comfyui",
+    "categorias": [
+      "arte"
+    ],
+    "formato": "Artigo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Integração de TRELLIS.2 ao ComfyUI; guia de terceiros.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-2-pipeline/04-arte-3d-com-ia-e-blender.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "mcp-for-blender (GitHub)",
+    "url": "https://github.com/ahujasid/mcp-for-blender",
+    "categorias": [
+      "mcp"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Automação do Blender por MCP.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-2-pipeline/04-arte-3d-com-ia-e-blender.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "02",
+      "04"
+    ]
+  },
+  {
+    "titulo": "FreeMoCap (GitHub)",
+    "url": "https://github.com/freemocap/freemocap",
+    "categorias": [
+      "animacao"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Captura de movimento com câmeras comuns.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-2-pipeline/05-animacao-e-mocap.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "05"
+    ]
+  },
+  {
+    "titulo": "ACE-Step (GitHub)",
+    "url": "https://github.com/ace-step/ACE-Step",
+    "categorias": [
+      "audio"
+    ],
+    "formato": "Modelo / código",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Geração musical; verificar pesos e versão atual.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-2-pipeline/07-audio-musica-e-lipsync.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "07"
+    ]
+  },
+  {
+    "titulo": "Comparativo de TTS Open Source (Nov/2026)",
+    "url": "https://www.bland.ai/blog/open-source-tts-compared",
+    "categorias": [
+      "audio"
+    ],
+    "formato": "Artigo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Comparação de soluções de TTS; validar benchmarks e licenças.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-2-pipeline/07-audio-musica-e-lipsync.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "07"
+    ]
+  },
+  {
+    "titulo": "Chatterbox TTS (MIT)",
+    "url": "https://github.com/resemble-ai/chatterbox",
+    "categorias": [
+      "audio"
+    ],
+    "formato": "Modelo / código",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "MIT segundo o arquivo original; conferir LICENSE",
+    "nota": "Síntese de voz; verificar condições dos pesos e vozes.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-2-pipeline/07-audio-musica-e-lipsync.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "07"
+    ]
+  },
+  {
+    "titulo": "RenderDoc (GitHub)",
+    "url": "https://github.com/baldurk/renderdoc",
+    "categorias": [
+      "performance"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Captura e inspeção de frames gráficos.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-3-engenharia/08-graficos-e-otimizacao-60fps.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "08"
+    ]
+  },
+  {
+    "titulo": "AMD FidelityFX SDK / FSR 3.1.6 (GitHub · MIT)",
+    "url": "https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK",
+    "categorias": [
+      "performance"
+    ],
+    "formato": "SDK",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "MIT segundo o arquivo original; conferir LICENSE",
+    "nota": "Upscaling e renderização; verificar versão e licença de cada componente.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-3-engenharia/08-graficos-e-otimizacao-60fps.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "08"
+    ]
+  },
+  {
+    "titulo": "GdUnit4 GitHub Action (GitHub)",
+    "url": "https://github.com/MikeSchulze/gdUnit4-action",
+    "categorias": [
+      "qa"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Automação de testes Godot no GitHub Actions.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-3-engenharia/09-qa-playtest-e-polimento.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "09"
+    ]
+  },
+  {
+    "titulo": "PostHog (GitHub)",
+    "url": "https://github.com/posthog/posthog",
+    "categorias": [
+      "marketing"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Telemetria; conferir licenças dos componentes e custos de hospedagem.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "README.md",
+        "trilha/fase-4-negocios/12-telemetria-e-monetizacao.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "GameAnalytics Godot SDK",
+    "url": "https://github.com/GameAnalytics/GA-SDK-GODOT",
+    "categorias": [
+      "marketing"
+    ],
+    "formato": "SDK",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Integração de analytics à Godot; SDK e serviço são distintos.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-4-negocios/12-telemetria-e-monetizacao.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "GameAnalytics UE5 SDK",
+    "url": "https://github.com/GameAnalytics/GA-SDK-UNREAL",
+    "categorias": [
+      "marketing"
+    ],
+    "formato": "SDK",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Integração de analytics à Unreal; SDK e serviço são distintos.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "FERRAMENTAS-OPEN-SOURCE.md",
+        "trilha/fase-4-negocios/12-telemetria-e-monetizacao.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "Godot 3D Multiplayer Template (`devmoreir4` · GitHub · MIT)",
+    "url": "https://github.com/devmoreir4/godot-3d-multiplayer-template",
+    "categorias": [
+      "multiplayer"
+    ],
+    "formato": "Projeto",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "MIT segundo o arquivo original; conferir LICENSE",
+    "nota": "Template 3D com inventário e servidor dedicado.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "PROJETOS-OPEN-SOURCE.md",
+        "README.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": []
+  },
+  {
+    "titulo": "Godot 3D C++ Multiplayer Shooter Tutorial (`kburchfiel` · GitHub · MIT)",
+    "url": "https://github.com/kburchfiel/godot_cpp_3d_tutorial",
+    "categorias": [
+      "multiplayer"
+    ],
+    "formato": "Tutorial / código",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "MIT segundo o arquivo original; conferir LICENSE",
+    "nota": "Estudo de multiplayer 3D e GDExtension em C++.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "PROJETOS-OPEN-SOURCE.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": []
+  },
+  {
+    "titulo": "Nakama (`heroiclabs` · GitHub · Apache 2.0)",
+    "url": "https://github.com/heroiclabs/nakama",
+    "categorias": [
+      "multiplayer"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Apache-2.0 segundo o arquivo original; conferir LICENSE",
+    "nota": "Backend multiplayer, matchmaking e persistência.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "PROJETOS-OPEN-SOURCE.md",
+        "README.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": []
+  },
+  {
+    "titulo": "Terrain3D (`TokisanGames` · GitHub · MIT)",
+    "url": "https://github.com/TokisanGames/Terrain3D",
+    "categorias": [
+      "multiplayer"
+    ],
+    "formato": "Repositório",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "MIT segundo o arquivo original; conferir LICENSE",
+    "nota": "Terrenos 3D para Godot; útil em mundos abertos.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "PROJETOS-OPEN-SOURCE.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": []
+  },
+  {
+    "titulo": "Develop.games",
+    "url": "https://develop.games/",
+    "categorias": [
+      "design"
+    ],
+    "formato": "Guia",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Escopo, GDD e desenvolvimento indie.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "README.md",
+        "trilha/fase-1-fundacao/01-escopo-e-gdd.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "The Level Design Book",
+    "url": "https://book.leveldesignbook.com/",
+    "categorias": [
+      "design"
+    ],
+    "formato": "Livro",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Leitura gratuita; CC BY-NC-SA conforme referência anterior, conferir edição",
+    "nota": "Blockout, métricas e fluxo do jogador.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "README.md",
+        "trilha/fase-1-fundacao/03-greyboxing-e-level-design.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "How To Market A Game",
+    "url": "https://howtomarketagame.com/",
+    "categorias": [
+      "marketing"
+    ],
+    "formato": "Artigos",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Pesquisa de mercado, posicionamento e wishlists; materiais pagos opcionais fora da seleção.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "README.md",
+        "trilha/fase-4-negocios/11-marketing-e-wishlists.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "SteamDB",
+    "url": "https://steamdb.info/",
+    "categorias": [
+      "marketing"
+    ],
+    "formato": "Ferramenta web",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Consulta de dados públicos de jogos Steam.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "README.md",
+        "trilha/fase-4-negocios/11-marketing-e-wishlists.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "Blender 4.5 todas as novidades (PT-BR)",
+    "url": "https://www.youtube.com/watch?v=MyM8xh-gw1s",
+    "categorias": [
+      "arte"
+    ],
+    "formato": "Vídeo",
+    "idioma": "PT-BR",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Novidades de Blender 4.5 em português.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-2-pipeline/04-arte-3d-com-ia-e-blender.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "Godot Shaders (Open Source)",
+    "url": "https://godotshaders.com/",
+    "categorias": [
+      "vfx"
+    ],
+    "formato": "Catálogo",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Shaders comunitários; verificar licença de cada shader.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-2-pipeline/06-vfx-ui-e-game-feel.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "06"
+    ]
+  },
+  {
+    "titulo": "Game UI Database",
+    "url": "https://www.gameuidatabase.com/",
+    "categorias": [
+      "vfx"
+    ],
+    "formato": "Galeria",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Referências visuais de UI; não autoriza reutilizar imagens.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-2-pipeline/06-vfx-ui-e-game-feel.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "06"
+    ]
+  },
+  {
+    "titulo": "Kenney.nl",
+    "url": "https://kenney.nl/",
+    "categorias": [
+      "vfx"
+    ],
+    "formato": "Assets",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Assets para prototipagem; confirmar licença de cada pacote.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-2-pipeline/06-vfx-ui-e-game-feel.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "06"
+    ]
+  },
+  {
+    "titulo": "Mastering Performance Analysis with Unreal Insights (YouTube)",
+    "url": "https://www.youtube.com/watch?v=HQLYkwoDoT4",
+    "categorias": [
+      "performance"
+    ],
+    "formato": "Vídeo",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Análise de desempenho na Unreal.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-3-engenharia/08-graficos-e-otimizacao-60fps.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "08"
+    ]
+  },
+  {
+    "titulo": "Profiling with Purpose (Epic Dev · Set/2026)",
+    "url": "https://dev.epicgames.com/community/learning/tutorials/qEzo/unreal-engine-profiling-with-purpose-performance-lessons-from-a-real-unreal-project",
+    "categorias": [
+      "performance"
+    ],
+    "formato": "Tutorial",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Estudo de caso de profiling; data original precisa de revisão.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-3-engenharia/08-graficos-e-otimizacao-60fps.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "08"
+    ]
+  },
+  {
+    "titulo": "How we optimized our 3D Godot game to hit 60 FPS on an Intel HD",
+    "url": "https://www.reddit.com/r/godot/comments/1p8v3vd/how_we_optimized_our_3d_godot_game_to_hit_60_fps/",
+    "categorias": [
+      "performance"
+    ],
+    "formato": "Discussão comunitária",
+    "idioma": "A confirmar",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Estudo de caso de otimização Godot, não benchmark universal.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-3-engenharia/08-graficos-e-otimizacao-60fps.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "08"
+    ]
+  },
+  {
+    "titulo": "Next Fest Marketing Q&A – Chris Zukowski (YouTube · Jan/2026)",
+    "url": "https://www.youtube.com/watch?v=4jQEfkpBezY",
+    "categorias": [
+      "marketing"
+    ],
+    "formato": "Vídeo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Divulgação e Next Fest; confirmar data e regras vigentes.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-4-negocios/11-marketing-e-wishlists.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "Asset Library v3.0.1 · Mai/2026",
+    "url": "https://godotengine.org/asset-library/asset/5162",
+    "categorias": [
+      "marketing"
+    ],
+    "formato": "Asset Library",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Acesso/licença a confirmar na origem",
+    "nota": "Distribuição do SDK de analytics; confirmar versão.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-4-negocios/12-telemetria-e-monetizacao.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "Steam Pricing Strategy Guide (2026)",
+    "url": "https://www.steampageanalyzer.com/blog/steam-pricing-strategy",
+    "categorias": [
+      "monetizacao"
+    ],
+    "formato": "Artigo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Estratégia de preços; conferir recomendações na Steamworks.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-4-negocios/12-telemetria-e-monetizacao.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "12"
+    ]
+  },
+  {
+    "titulo": "Steam Regional Pricing for Indie Games (2026)",
+    "url": "https://marketyourindie.com/learn/steam-regional-pricing-guide",
+    "categorias": [
+      "monetizacao"
+    ],
+    "formato": "Artigo",
+    "idioma": "A confirmar",
+    "recencia": "2026 indicado no título original; data não reconfirmada",
+    "acesso_licenca": "Referência pública indicada na origem; acesso integral e licença a confirmar",
+    "nota": "Precificação regional; conferir regras oficiais vigentes.",
+    "origens": {
+      "games-com-ia-open-source": [
+        "trilha/fase-4-negocios/12-telemetria-e-monetizacao.md"
+      ]
+    },
+    "verificacao": "Importado; revisão externa integral pendente",
+    "modulos": [
+      "12"
+    ]
+  },
+  {
+    "titulo": "AI Game Dev — Tutorials",
+    "url": "https://aigamedev.ai/tutorials/",
+    "formato": "Série de tutoriais",
+    "idioma": "EN",
+    "recencia": "Catálogo ativo; data individual variável",
+    "acesso_licenca": "Leitura gratuita; licença do conteúdo não confirmada",
+    "nota": "Trilhas práticas com agentes, de protótipos a jogos incrementais. Algumas práticas usam Claude.",
+    "categorias": [
+      "cursos"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "01-cursos-e-tutoriais"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "01"
+    ]
+  },
+  {
+    "titulo": "Primeiro platformer com IA",
+    "url": "https://aigamedev.ai/tutorials/double-jump-phaser/",
+    "formato": "Tutorial",
+    "idioma": "EN",
+    "recencia": "Data não confirmada",
+    "acesso_licenca": "Leitura gratuita; Claude pode ter custo",
+    "nota": "Construa um jogo web com Phaser; observe como o autor mede e corrige o salto.",
+    "categorias": [
+      "cursos"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "01-cursos-e-tutoriais"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "01"
+    ]
+  },
+  {
+    "titulo": "Godot 4.7 — primeiro jogo 2D",
+    "url": "https://docs.godotengine.org/en/4.7/getting_started/first_2d_game/index.html",
+    "formato": "Tutorial oficial",
+    "idioma": "EN",
+    "recencia": "Versão 4.7 de 2026",
+    "acesso_licenca": "Documentação gratuita; engine MIT",
+    "nota": "Percorra o tutorial completo e use a IA para revisão, não para substituir o entendimento.",
+    "categorias": [
+      "engines"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "01-cursos-e-tutoriais"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Godot 4.7.2 — release",
+    "url": "https://godotengine.org/article/maintenance-release-godot-4-7-2/",
+    "formato": "Notas oficiais",
+    "idioma": "EN",
+    "recencia": "2026-08-18",
+    "acesso_licenca": "Leitura gratuita; engine MIT",
+    "nota": "Confira mudanças e mantenha o projeto numa versão estável compatível.",
+    "categorias": [
+      "engines"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "01-cursos-e-tutoriais"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Hugging Face — Context Course",
+    "url": "https://github.com/huggingface/context-course",
+    "formato": "Curso / repositório",
+    "idioma": "EN",
+    "recencia": "Data não confirmada",
+    "acesso_licenca": "Acesso público; licença não confirmada",
+    "nota": "Fundamentos de context engineering para agentes de código.",
+    "categorias": [
+      "agentes"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "02-agentes-e-contexto"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Claude Code Game Studios",
+    "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "formato": "Repositório",
+    "idioma": "EN",
+    "recencia": "Versão consultada em 2026; data de atualização não confirmada",
+    "acesso_licenca": "MIT",
+    "nota": "Examine a divisão de responsabilidades, os agentes e as skills de um estúdio virtual. Claude Code pode ter custo.",
+    "categorias": [
+      "agentes"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "02-agentes-e-contexto"
+      ]
+    },
+    "verificacao": "Localizado novamente na busca em 2026-11-28; execução e licença integral não auditadas",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Awesome Gamedev Agent Skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "formato": "Repositório",
+    "idioma": "EN",
+    "recencia": "2026-11-11 (validação declarada pelo projeto)",
+    "acesso_licenca": "Apache-2.0",
+    "nota": "Compare o roteamento de skills e os exemplos por engine. Resultados de testes são declarações dos mantenedores.",
+    "categorias": [
+      "agentes"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "02-agentes-e-contexto"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Everything Game Dev Code",
+    "url": "https://github.com/MRCalderon3D/everything-game-dev-code",
+    "formato": "Repositório",
+    "idioma": "EN",
+    "recencia": "Data não confirmada",
+    "acesso_licenca": "MIT",
+    "nota": "Estrutura de agentes e workflows para múltiplas engines e clientes de IA.",
+    "categorias": [
+      "agentes"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "02-agentes-e-contexto"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "VibeGamer — Skills e MCPs",
+    "url": "https://vibegamer.io/pt-br/blog/game-dev-agent-skills",
+    "formato": "Artigo",
+    "idioma": "PT-BR",
+    "recencia": "2026-11-21",
+    "acesso_licenca": "Leitura gratuita; licença do artigo não confirmada",
+    "nota": "Compare integrações por engine, 3D, sprites e áudio. Verifique o upstream antes de instalar.",
+    "categorias": [
+      "agentes"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "02-agentes-e-contexto"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Quatro sessões de agentes em paralelo",
+    "url": "https://aigamedev.ai/tutorials/neta-four-cities-parallel/",
+    "formato": "Estudo de caso",
+    "idioma": "EN",
+    "recencia": "Data não confirmada",
+    "acesso_licenca": "Leitura gratuita; execução com Claude pode ter custo",
+    "nota": "Observe a separação de módulos e a integração de contribuições paralelas.",
+    "categorias": [
+      "agentes"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "02-agentes-e-contexto"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02"
+    ]
+  },
+  {
+    "titulo": "Godot 4.7",
+    "url": "https://godotengine.org/releases/4.7/",
+    "formato": "Release oficial",
+    "idioma": "EN",
+    "recencia": "Godot 4.7 lançado em junho de 2026 (política oficial)",
+    "acesso_licenca": "Engine MIT",
+    "nota": "Conheça os recursos da versão antes de escolher a arquitetura.",
+    "categorias": [
+      "engines"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "03-engines-e-mcp"
+      ]
+    },
+    "verificacao": "Localizado novamente na busca em 2026-11-28; execução e licença integral não auditadas",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "01",
+      "03"
+    ]
+  },
+  {
+    "titulo": "Godot MCP",
+    "url": "https://github.com/Coding-Solo/godot-mcp",
+    "formato": "Repositório",
+    "idioma": "EN",
+    "recencia": "Data não confirmada",
+    "acesso_licenca": "MIT",
+    "nota": "Inspecione ferramentas de execução do editor, projetos e captura de logs.",
+    "categorias": [
+      "mcp"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "03-engines-e-mcp"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02",
+      "04"
+    ]
+  },
+  {
+    "titulo": "Unreal Engine Skills — Epic Games",
+    "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+    "formato": "Repositório oficial",
+    "idioma": "EN",
+    "recencia": "Data não confirmada",
+    "acesso_licenca": "Licença específica a confirmar; Unreal proprietária",
+    "nota": "Examine as instruções oficiais para integração de agentes com Unreal.",
+    "categorias": [
+      "mcp"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "03-engines-e-mcp"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02",
+      "04"
+    ]
+  },
+  {
+    "titulo": "Unreal MCP and Claude Code in UE 5.8",
+    "url": "https://dev.epicgames.com/community/learning/tutorials/l0R8y/unreal-engine-unreal-mcp-and-claude-code-in-ue-5-8-setup-and-a-python-bridge",
+    "formato": "Tutorial comunitário",
+    "idioma": "EN",
+    "recencia": "Novembro de 2026 (indexação recente); dia exato não reconfirmado",
+    "acesso_licenca": "Página pública; conteúdo integral não recuperado",
+    "nota": "Referência candidata para configurar a ponte Python. Conferir conteúdo no navegador.",
+    "categorias": [
+      "mcp"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "03-engines-e-mcp"
+      ]
+    },
+    "verificacao": "Localizado novamente na busca em 2026-11-28; execução e licença integral não auditadas",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "02",
+      "04"
+    ]
+  },
+  {
+    "titulo": "GameFactory-3A",
+    "url": "https://github.com/OpenDCAI/GameFactory-3A",
+    "formato": "Framework / pesquisa",
+    "idioma": "EN",
+    "recencia": "2026 (citação do projeto)",
+    "acesso_licenca": "Apache-2.0; dependências e modelos têm licenças próprias",
+    "nota": "Estude a arquitetura de produção de jogos e assets com agentes. Investigue os componentes de movimento e áudio e as interfaces entre etapas de produção.",
+    "categorias": [
+      "arte",
+      "animacao"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "04-assets-3d-e-arte",
+        "05-animacao-e-audio"
+      ]
+    },
+    "verificacao": "Localizado novamente na busca em 2026-11-28; execução e licença integral não auditadas",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "04",
+      "05"
+    ]
+  },
+  {
+    "titulo": "TRELLIS.2",
+    "url": "https://github.com/microsoft/TRELLIS.2",
+    "formato": "Modelo e código",
+    "idioma": "EN",
+    "recencia": "Data de atualização não confirmada",
+    "acesso_licenca": "MIT no repositório; verificar pesos e dependências",
+    "nota": "Geração 3D a partir de imagens com materiais PBR; confira requisitos de GPU.",
+    "categorias": [
+      "arte"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "04-assets-3d-e-arte"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "Image-to-3D in ComfyUI with TRELLIS.2",
+    "url": "https://www.3dart.it/en/image-to-3d-comfyui-trellis-2-mesh-blender-en/",
+    "formato": "Tutorial",
+    "idioma": "EN",
+    "recencia": "2026-11-26",
+    "acesso_licenca": "Leitura gratuita; licença do artigo não confirmada",
+    "nota": "Fluxo de imagem para GLB e tratamento da malha no Blender, incluindo cuidados de licenciamento.",
+    "categorias": [
+      "arte"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "04-assets-3d-e-arte"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "04"
+    ]
+  },
+  {
+    "titulo": "HY-Motion 1.0",
+    "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+    "formato": "Modelo e código",
+    "idioma": "EN",
+    "recencia": "Data de atualização não confirmada",
+    "acesso_licenca": "Licença própria; não classificado como open source OSI",
+    "nota": "Geração de movimento humano. Verifique restrições territoriais e comerciais dos pesos antes de uso.",
+    "categorias": [
+      "animacao"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "05-animacao-e-audio"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "05"
+    ]
+  },
+  {
+    "titulo": "ACE-Step 1.5",
+    "url": "https://github.com/ace-step/ACE-Step-1.5",
+    "formato": "Modelo e código",
+    "idioma": "EN",
+    "recencia": "2026-04-02 (release XL)",
+    "acesso_licenca": "MIT no repositório; conferir pesos",
+    "nota": "Geração musical local; considere VRAM, direitos dos insumos e originalidade do áudio.",
+    "categorias": [
+      "audio"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "05-animacao-e-audio"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "07"
+    ]
+  },
+  {
+    "titulo": "Godot 4.7 — Performance",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/performance/index.html",
+    "formato": "Documentação oficial",
+    "idioma": "EN",
+    "recencia": "Versão 4.7 de 2026",
+    "acesso_licenca": "Leitura gratuita; engine MIT",
+    "nota": "Estude gargalos de CPU/GPU, otimização 3D e compilação de shaders.",
+    "categorias": [
+      "performance"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "06-performance-e-qa"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "08"
+    ]
+  },
+  {
+    "titulo": "UE × AI Fieldguide — Hands-on Game QA with AI",
+    "url": "https://dev.epicgames.com/community/learning/tutorials/mXkkq/unreal-engine-ue-x-ai-fieldguide-hands-on-game-qa-with-ai",
+    "formato": "Tutorial comunitário",
+    "idioma": "EN",
+    "recencia": "Data não reconfirmada",
+    "acesso_licenca": "Página pública; conteúdo integral não recuperado",
+    "nota": "Referência candidata para QA assistido por agentes. Conferir conteúdo e requisitos no navegador.",
+    "categorias": [
+      "qa"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "06-performance-e-qa"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "09"
+    ]
+  },
+  {
+    "titulo": "Balanceamento com bots",
+    "url": "https://aigamedev.ai/tutorials/balance-incremental-economy-bots/",
+    "formato": "Estudo de caso",
+    "idioma": "EN",
+    "recencia": "Data não confirmada",
+    "acesso_licenca": "Leitura gratuita; execução com Claude pode ter custo",
+    "nota": "Analise a simulação de partidas e os indicadores de ritmo e economia. Aprenda a instrumentar o ritmo do jogo e testar hipóteses por simulação. Não substitui telemetria real. Avalie progressão e balanceamento; não é um tutorial de monetização comercial.",
+    "categorias": [
+      "qa",
+      "marketing",
+      "monetizacao"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "06-performance-e-qa",
+        "08-marketing-e-dados",
+        "09-monetizacao"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "09",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "Steamworks — Content Survey",
+    "url": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey",
+    "formato": "Documentação oficial",
+    "idioma": "EN",
+    "recencia": "Documentação contínua, consultada em 2026",
+    "acesso_licenca": "Leitura gratuita; plataforma proprietária",
+    "nota": "Verifique as declarações exigidas sobre conteúdo e IA.",
+    "categorias": [
+      "publicacao"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "07-publicacao-steam"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "10"
+    ]
+  },
+  {
+    "titulo": "Steam Direct Fee",
+    "url": "https://partner.steamgames.com/doc/gettingstarted/appfee",
+    "formato": "Documentação oficial",
+    "idioma": "EN",
+    "recencia": "Documentação contínua, consultada em 2026",
+    "acesso_licenca": "Leitura gratuita; publicação tem taxa",
+    "nota": "Conheça as condições de publicação e recuperação da taxa.",
+    "categorias": [
+      "publicacao"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "07-publicacao-steam"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "10"
+    ]
+  },
+  {
+    "titulo": "Steamworks — documentação geral",
+    "url": "https://partner.steamgames.com/doc/home",
+    "formato": "Documentação oficial",
+    "idioma": "EN",
+    "recencia": "Documentação contínua, consultada em 2026",
+    "acesso_licenca": "Leitura gratuita; plataforma proprietária",
+    "nota": "Consulte as seções de builds, demos, revisão e processo de lançamento. Consulte as áreas de marketing, tráfego e relatórios da plataforma.",
+    "categorias": [
+      "publicacao",
+      "marketing"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "07-publicacao-steam",
+        "08-marketing-e-dados"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "Steamworks — Wishlists",
+    "url": "https://partner.steamgames.com/doc/marketing/wishlist",
+    "formato": "Documentação oficial",
+    "idioma": "EN",
+    "recencia": "Documentação contínua, consultada em 2026",
+    "acesso_licenca": "Leitura gratuita; plataforma proprietária",
+    "nota": "Entenda os mecanismos de wishlists e as notificações.",
+    "categorias": [
+      "marketing"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "08-marketing-e-dados"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "titulo": "Steamworks — Pricing",
+    "url": "https://partner.steamgames.com/doc/store/pricing",
+    "formato": "Documentação oficial",
+    "idioma": "EN",
+    "recencia": "Documentação contínua, consultada em 2026",
+    "acesso_licenca": "Leitura gratuita",
+    "nota": "Entenda precificação e moedas.",
+    "categorias": [
+      "monetizacao"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "09-monetizacao"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "12"
+    ]
+  },
+  {
+    "titulo": "Steamworks — Free To Play Games",
+    "url": "https://partner.steamgames.com/doc/store/freetoplay",
+    "formato": "Documentação oficial",
+    "idioma": "EN",
+    "recencia": "Documentação contínua, consultada em 2026",
+    "acesso_licenca": "Leitura gratuita",
+    "nota": "Conheça opções e requisitos para jogos gratuitos com monetização.",
+    "categorias": [
+      "monetizacao"
+    ],
+    "origens": {
+      "awesome-ai-gamedev-2026": [
+        "09-monetizacao"
+      ]
+    },
+    "verificacao": "Metadados herdados da curadoria anterior; não revalidados integralmente",
+    "consulta_anterior": "2026-11-28",
+    "modulos": [
+      "12"
+    ]
+  },
+  {
+    "titulo": "Unreal MCP in Unreal Editor",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor",
+    "categorias": [
+      "mcp"
+    ],
+    "formato": "Documentação",
+    "idioma": "EN",
+    "recencia": "Documentação contínua; versão 5.9 indexada em novembro de 2026",
+    "acesso_licenca": "Acesso público; conferir licença do conteúdo e dependências",
+    "nota": "Documentação oficial da integração MCP; selecionar a versão correspondente à engine instalada.",
+    "origens": {
+      "pesquisa complementar": [
+        "2026-11-28"
+      ]
+    },
+    "verificacao": "Localizado na busca em 2026-11-28; não executado",
+    "modulos": [
+      "02",
+      "04"
+    ]
+  },
+  {
+    "titulo": "GameFactory-3A — configuração de skills",
+    "url": "https://github.com/OpenDCAI/GameFactory-3A/blob/main/agent_skills/setting_overview.md",
+    "categorias": [
+      "arte"
+    ],
+    "formato": "Documentação",
+    "idioma": "EN",
+    "recencia": "Data de publicação não confirmada",
+    "acesso_licenca": "Acesso público; conferir licença do conteúdo e dependências",
+    "nota": "Leia o guia de configuração antes de executar a pipeline; revisar dependências e permissões.",
+    "origens": {
+      "pesquisa complementar": [
+        "2026-11-28"
+      ]
+    },
+    "verificacao": "Localizado na busca em 2026-11-28; não executado",
+    "modulos": [
+      "04"
+    ]
+  }
+]

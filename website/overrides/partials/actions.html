@@ -1,0 +1,35 @@
+{#- Igual ao partial do tema, com uma diferença: uma página pode definir edit_url no front
+    matter. website/prepare.py usa isso nas páginas que gera para arquivos sem extensão
+    (LICENSE, templates/gitattributes-*), para o botão abrir o arquivo real no GitHub. -#}
+{% set edit_url = page.meta.edit_url if page.meta and page.meta.edit_url else page.edit_url %}
+{% if "content.action.copy" in features and page.markdown_url %}
+  <button type="button" title="{{ lang.t('action.copy') }}" aria-label="{{ lang.t('action.copy') }}" class="md-content__button md-icon" data-md-copy-url="{{ page.markdown_url | url }}">
+    {% set icon = config.theme.icon.copy or "material/content-copy" %}
+    {% include ".icons/" ~ icon ~ ".svg" %}
+  </button>
+{% endif %}
+{% if edit_url %}
+  {% if "content.action.edit" in features %}
+    <a href="{{ edit_url }}" title="{{ lang.t('action.edit') }}" class="md-content__button md-icon" rel="edit">
+      {% set icon = config.theme.icon.edit or "material/file-edit-outline" %}
+      <span aria-hidden="true">
+        {% include ".icons/" ~ icon ~ ".svg" %}
+      </span>
+      <span class="md-visually-hidden">{{ lang.t('action.edit') }}</span>
+    </a>
+  {% endif %}
+  {% if "content.action.view" in features %}
+    {% if "/blob/" in edit_url %}
+      {% set part = "/blob/" %}
+    {% else %}
+      {% set part = "/edit/" %}
+    {% endif %}
+    <a href="{{ edit_url | replace(part, '/raw/') }}" title="{{ lang.t('action.view') }}" class="md-content__button md-icon">
+      {% set icon = config.theme.icon.view or "material/file-eye-outline" %}
+      <span aria-hidden="true">
+        {% include ".icons/" ~ icon ~ ".svg" %}
+      </span>
+      <span class="md-visually-hidden">{{ lang.t('action.view') }}</span>
+    </a>
+  {% endif %}
+{% endif %}

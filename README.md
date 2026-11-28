@@ -77,4 +77,4 @@ O comando depende da publicação da pasta da Skill na branch principal. Veja as
 
 A trilha e a curadoria derivada da base original conservam CC BY-NC-SA 4.0; os templates conservam MIT. A curadoria anterior CC BY 4.0 continua sob sua licença original quando utilizada separadamente. Veja [LICENSE](LICENSE) para detalhes e [CURADORIA.md](CURADORIA.md) para limitações e critérios. A restrição NC impede classificar todo o conteúdo textual como plenamente livre para uso comercial.
 
-Sem GitHub Pages, backend, cadastro, dependências ou build. Leia diretamente no GitHub.
+Leia no [site](https://rafaelcoelhox.github.io/awesome-ai-gamedev/), gerado com [Zensical](https://zensical.org) a partir destes mesmos arquivos Markdown, ou diretamente no GitHub. Sem backend nem cadastro.

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{#- Mona Sans (texto) e Geist Mono (código), direto do Google Fonts -#}
+{% block fonts %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..600&family=Geist+Mono:wght@400..500&display=swap">
+  <style>:root{--md-text-font:"Mona Sans";--md-code-font:"Geist Mono"}</style>
+{% endblock %}
+
+{% block extrahead %}
+  {% set title = config.site_name if page.is_homepage else (page.title ~ " · " ~ config.site_name) %}
+  {% set description = page.meta.description if page.meta and page.meta.description else config.site_description %}
+  <meta name="theme-color" content="#f4f4f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18191b" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/site/share.png">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+{% endblock %}

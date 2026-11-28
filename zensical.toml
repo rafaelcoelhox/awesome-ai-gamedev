@@ -1,0 +1,175 @@
+# Site do Awesome AI GameDev, gerado com Zensical (https://zensical.org).
+#
+# As páginas são os próprios Markdown do repositório. O Zensical não aceita
+# docs_dir = ".", então website/prepare.py copia os arquivos para build/docs antes:
+#
+#   python3 website/prepare.py && zensical serve     # prévia em http://localhost:8000
+#   python3 website/prepare.py && zensical build     # site estático em build/site
+#
+# Página nova no repositório? Acrescente-a ao nav abaixo.
+
+[project]
+site_name = "Awesome AI GameDev"
+site_description = "Curadoria gratuita em português para aprender a criar, otimizar e publicar jogos com inteligência artificial."
+site_url = "https://rafaelcoelhox.github.io/awesome-ai-gamedev/"
+repo_url = "https://github.com/rafaelcoelhox/awesome-ai-gamedev"
+repo_name = "rafaelcoelhox/awesome-ai-gamedev"
+edit_uri = "edit/main/"
+copyright = "Texto, curadoria e trilha sob CC BY-NC-SA 4.0 · templates sob MIT · <a href=\"https://github.com/rafaelcoelhox/awesome-ai-gamedev\">código-fonte no GitHub</a>"
+
+docs_dir = "build/docs"
+site_dir = "build/site"
+
+# O Zensical deixa a pasta templates/ de fora por padrão; aqui ela é conteúdo.
+exclude_docs = """
+!/templates/
+"""
+
+extra_css = ["assets/site/site.css"]
+extra_javascript = ["assets/site/site.js"]
+
+nav = [
+  { "Início" = "README.md" },
+  { "Trilha" = [
+    { "Fase 1 · Fundação" = [
+      { "01 · Escopo e one-page GDD" = "trilha/fase-1-fundacao/01-escopo-e-gdd.md" },
+      { "02 · Git, agentes e MCP" = "trilha/fase-1-fundacao/02-agentes-git-e-mcp.md" },
+      { "03 · Greyboxing e level design" = "trilha/fase-1-fundacao/03-greyboxing-e-level-design.md" },
+    ] },
+    { "Fase 2 · Pipeline" = [
+      { "04 · Arte 3D com IA e Blender" = "trilha/fase-2-pipeline/04-arte-3d-com-ia-e-blender.md" },
+      { "05 · Animação e mocap" = "trilha/fase-2-pipeline/05-animacao-e-mocap.md" },
+      { "06 · VFX, UI e game feel" = "trilha/fase-2-pipeline/06-vfx-ui-e-game-feel.md" },
+      { "07 · Áudio, música e lip sync" = "trilha/fase-2-pipeline/07-audio-musica-e-lipsync.md" },
+    ] },
+    { "Fase 3 · Engenharia" = [
+      { "08 · Gráficos e 60 FPS" = "trilha/fase-3-engenharia/08-graficos-e-otimizacao-60fps.md" },
+      { "09 · QA, playtest e polimento" = "trilha/fase-3-engenharia/09-qa-playtest-e-polimento.md" },
+    ] },
+    { "Fase 4 · Negócios" = [
+      { "10 · Steam e compliance de IA" = "trilha/fase-4-negocios/10-steam-e-compliance-ia.md" },
+      { "11 · Marketing e wishlists" = "trilha/fase-4-negocios/11-marketing-e-wishlists.md" },
+      { "12 · Telemetria e monetização" = "trilha/fase-4-negocios/12-telemetria-e-monetizacao.md" },
+    ] },
+  ] },
+  { "Catálogo" = [
+    { "Cursos gratuitos" = "CURSOS-GRATUITOS.md" },
+    { "Projetos para estudar" = "PROJETOS-OPEN-SOURCE.md" },
+    { "Stack de ferramentas" = "FERRAMENTAS-OPEN-SOURCE.md" },
+    { "Por assunto" = [
+      { "Cursos e tutoriais" = "recursos/cursos.md" },
+      { "Agentes, Skills e contexto" = "recursos/agentes.md" },
+      { "MCP e automação" = "recursos/mcp.md" },
+      { "Engines e programação" = "recursos/engines.md" },
+      { "Game design e level design" = "recursos/design.md" },
+      { "Arte 3D e assets" = "recursos/arte.md" },
+      { "Animação e motion capture" = "recursos/animacao.md" },
+      { "Áudio e música" = "recursos/audio.md" },
+      { "Shaders, VFX e UI" = "recursos/vfx.md" },
+      { "Multiplayer e mundos 3D" = "recursos/multiplayer.md" },
+      { "Performance e gráficos" = "recursos/performance.md" },
+      { "QA e testes" = "recursos/qa.md" },
+      { "Publicação na Steam" = "recursos/publicacao.md" },
+      { "Marketing e telemetria" = "recursos/marketing.md" },
+      { "Monetização" = "recursos/monetizacao.md" },
+    ] },
+  ] },
+  { "GameDev Tutor" = [
+    "skills/gamedev-tutor/README.md",
+    { "Instruções da Skill" = "skills/gamedev-tutor/SKILL.md" },
+    { "Cenários de validação" = "skills/gamedev-tutor/VALIDATION.md" },
+    { "Guias" = [
+      { "Montagem de curso" = "skills/gamedev-tutor/references/course-builder.md" },
+      { "Tutoria" = "skills/gamedev-tutor/references/tutoring.md" },
+      { "Aprendizado por projeto" = "skills/gamedev-tutor/references/project-based-learning.md" },
+      { "Avaliação" = "skills/gamedev-tutor/references/assessment.md" },
+      { "Aprendizado adaptativo" = "skills/gamedev-tutor/references/adaptive-learning.md" },
+      { "Busca de fontes" = "skills/gamedev-tutor/references/resource-discovery.md" },
+      { "Registro de progresso" = "skills/gamedev-tutor/references/progress-tracking.md" },
+    ] },
+    { "Modelos" = [
+      { "Curso" = "skills/gamedev-tutor/assets/course-template.md" },
+      { "Aula" = "skills/gamedev-tutor/assets/lesson-template.md" },
+      { "Avaliação" = "skills/gamedev-tutor/assets/assessment-template.md" },
+      { "Perfil do aluno" = "skills/gamedev-tutor/assets/student-profile.md" },
+      { "Progresso" = "skills/gamedev-tutor/assets/progress-template.md" },
+      { "Procedência do catálogo" = "skills/gamedev-tutor/assets/CATALOG-SOURCE.md" },
+    ] },
+    { "Licença da Skill" = "skills/gamedev-tutor/LICENSE.md" },
+  ] },
+  { "Templates" = [
+    { "One-page GDD" = "templates/one-page-gdd.md" },
+    { "AGENTS.md" = "templates/AGENTS.md" },
+    { "CLAUDE.md para estúdio" = "templates/CLAUDE-game-studio.md" },
+    { "Git LFS · Godot" = "templates/gitattributes-godot.md" },
+    { "Git LFS · Unreal" = "templates/gitattributes-unreal.md" },
+  ] },
+  { "Sobre" = [
+    { "Como contribuir" = "CONTRIBUTING.md" },
+    { "Política de curadoria" = "CURADORIA.md" },
+    { "Histórico" = "CHANGELOG.md" },
+    { "Licença" = "LICENSE.md" },
+  ] },
+]
+
+[project.extra]
+generator = false  # o rodapé fica só com licença e link para o código-fonte
+
+[project.theme]
+variant = "modern"
+language = "pt-BR"
+custom_dir = "website/overrides"
+favicon = "assets/site/favicon.svg"
+font = false  # Mona Sans e Geist Mono são carregadas em website/overrides/main.html
+features = [
+  "content.action.edit",
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.progress",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Usar o modo escuro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Usar o modo claro"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.magiclink = {}
+pymdownx.superfences = {}
+pymdownx.tasklist.custom_checkbox = true

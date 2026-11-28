@@ -1,0 +1,12 @@
+{% extends "main.html" %}
+
+{#- A página inicial é o README.md: sem barras laterais, sem botões de edição,
+    largura total do grid. website/prepare.py monta o hero e as seções. -#}
+{% block container %}
+  <div class="md-content home" data-md-component="content">
+    <article class="md-content__inner md-typeset">
+      <a id="__skip" tabindex="-1"></a>
+      {{ page.content }}
+    </article>
+  </div>
+{% endblock %}

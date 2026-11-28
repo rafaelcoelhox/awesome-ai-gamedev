@@ -1,0 +1,3 @@
+# Versão fixa: o tema sobrescreve blocos do base.html do Zensical (ainda 0.x).
+# Ao atualizar, rode a prévia e confira a página inicial e uma página da trilha.
+zensical==0.1.4
